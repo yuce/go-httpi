@@ -1,3 +1,3 @@
-module codeberg.org/yuce/go-httpi
+module github.com/yuce/go-httpi
 
 go 1.24

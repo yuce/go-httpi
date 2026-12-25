@@ -1,0 +1,4 @@
+
+task.test.do: [
+	| go test ./...
+]
